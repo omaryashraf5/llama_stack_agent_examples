@@ -2,7 +2,7 @@
 
 A comprehensive collection of examples demonstrating how to build agents with Llama Stack, from basic usage to advanced features including MCP (Model Context Protocol) tools.
 
-## 📚 What's Included
+## What's Included
 
 ### 1. Basic Agent Example (`llama_stack_agent_example.py`)
 - Simple agent creation and configuration
@@ -34,7 +34,7 @@ An all-in-one Jupyter notebook combining:
 ### 5. Debug Tools (`debug_stream.py`)
 Utility script for debugging streaming responses and understanding the event structure.
 
-## 🚀 Prerequisites
+## Prerequisites
 
 Before running these examples, ensure you have:
 
@@ -60,7 +60,7 @@ Before running these examples, ensure you have:
    pip install llama-stack-client
    ```
 
-## 📖 Usage
+## Usage
 
 ### Running Individual Examples
 
@@ -95,7 +95,7 @@ The examples use the following default configuration:
 
 You can modify these settings in each example file.
 
-## 🎯 Key Concepts Demonstrated
+## Key Concepts Demonstrated
 
 ### Agent Configuration
 - Model selection
@@ -122,7 +122,7 @@ You can modify these settings in each example file.
 - Context retention
 - RAG patterns
 
-## 📝 Example Workflows
+## Example Workflows
 
 ### Basic Q&A
 ```python
@@ -194,7 +194,7 @@ agent_config = AgentConfig(
 )
 ```
 
-## 🔍 Troubleshooting
+## Troubleshooting
 
 ### Server Connection Issues
 ```bash
@@ -219,14 +219,14 @@ ollama pull llama3.3:70b
 - Check event type is `"step_progress"`
 - Ensure streaming is enabled: `stream=True`
 
-## 📚 Additional Resources
+## Additional Resources
 
 - [Llama Stack Documentation](https://llama-stack.readthedocs.io/)
 - [Llama Stack GitHub](https://github.com/meta-llama/llama-stack)
 - [MCP Protocol Specification](https://modelcontextprotocol.io/)
 - [Ollama Documentation](https://ollama.ai/)
 
-## 🤝 Contributing
+## Contributing
 
 Feel free to add more examples or improve existing ones! Some ideas:
 - Real MCP server integration
@@ -236,17 +236,13 @@ Feel free to add more examples or improve existing ones! Some ideas:
 - Error handling patterns
 - Testing frameworks
 
-## 📄 License
+## License
 
 These examples are provided as educational resources for learning Llama Stack.
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 Built with:
 - **Llama Stack** - Meta's framework for LLM applications
 - **Ollama** - Local LLM runtime
 - **Python** - Programming language
-
----
-
-**Happy Building! 🚀**
